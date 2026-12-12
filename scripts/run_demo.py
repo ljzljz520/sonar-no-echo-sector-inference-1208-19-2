@@ -3,6 +3,7 @@
   python3 scripts/run_demo.py survey     # batch inference on both lines
   python3 scripts/run_demo.py samples    # classify all 60 shipped samples
   python3 scripts/run_demo.py calibration
+  python3 scripts/run_demo.py review     # 45-line acceptance review + sheet check
   python3 scripts/run_demo.py window     # GUI (requires tkinter + display)
 """
 
@@ -72,7 +73,35 @@ def cmd_window():
     open_window(MODEL_PATH)
 
 
+def cmd_review():
+    from sonarlake.review import (
+        KIND_LOW_SUPPORT, KIND_MISSING, check_against_sounding_sheet,
+        load_acceptance_survey, load_sounding_sheet, review_delivery,
+    )
+    model = SonarModel.load(MODEL_PATH)
+    registry = DeviceRegistry.load()
+    lines, _ = load_acceptance_survey()
+    delivery = review_delivery(lines, model, registry)
+    released = delivery.released_segments
+    returned = delivery.returned_segments
+    n_missing = sum(1 for s in returned if s.kind == KIND_MISSING)
+    n_low = sum(1 for s in returned if s.kind == KIND_LOW_SUPPORT)
+    print("== acceptance review: %d section lines ==" % len(lines))
+    print("released segments: %d | returned: %d (missing %d, low-support %d)"
+          % (len(released), len(returned), n_missing, n_low))
+    sealed = delivery.seal()
+    print("sealed missing boundaries: %d" % len(sealed["missing_boundaries"]))
+    for b in sealed["missing_boundaries"][:5]:
+        print("  %s cells %d-%d bounds=%s" % (
+            b["line_id"], b["start_index"], b["end_index"], b["bounds_m"]))
+    report = check_against_sounding_sheet(delivery, load_sounding_sheet())
+    print("sheet cross-check: %d lines, %d segments, %d missing intervals -> %s"
+          % (report["lines_checked"], report["segments_checked"],
+             report["missing_checked"],
+             "ALL MATCH" if report["all_match"] else report["mismatches"]))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "survey"
-    {"survey": cmd_survey, "samples": cmd_samples,
+    {"survey": cmd_survey, "samples": cmd_samples, "review": cmd_review,
      "calibration": cmd_calibration, "window": cmd_window}[cmd]()

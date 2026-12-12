@@ -1,0 +1,2832 @@
+{
+ "lines": [
+  {
+   "line_id": "A01",
+   "segments": [
+    {
+     "segment_id": "A01-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A01-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A01-s2",
+     "start_index": 14,
+     "end_index": 23,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A01-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      10.0,
+      28.0,
+      12.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A02",
+   "segments": [
+    {
+     "segment_id": "A02-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A02-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A02-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A02-s3",
+     "start_index": 23,
+     "end_index": 30,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A02-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      15.0,
+      28.0,
+      17.0,
+      46.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A03",
+   "segments": [
+    {
+     "segment_id": "A03-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A03-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A03-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A03-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A03-s4",
+     "start_index": 30,
+     "end_index": 37,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A03-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "bounds_m": [
+      46.0,
+      20.0,
+      60.0,
+      22.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A04",
+   "segments": [
+    {
+     "segment_id": "A04-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A04-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A04-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A04-s3",
+     "start_index": 23,
+     "end_index": 27,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A04-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      25.0,
+      16.0,
+      27.0,
+      28.0
+     ]
+    },
+    {
+     "segment_id": "A04-s3",
+     "start_index": 23,
+     "end_index": 27,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27
+     ],
+     "bounds_m": [
+      25.0,
+      46.0,
+      27.0,
+      56.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A05",
+   "segments": [
+    {
+     "segment_id": "A05-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A05-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A05-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "low-support"
+    },
+    {
+     "segment_id": "A05-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A05-s4",
+     "start_index": 30,
+     "end_index": 34,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A05-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      30.0,
+      28.0,
+      32.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A06",
+   "segments": [
+    {
+     "segment_id": "A06-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A06-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A06-s2",
+     "start_index": 14,
+     "end_index": 24,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A06-s2",
+     "start_index": 14,
+     "end_index": 24,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "bounds_m": [
+      35.0,
+      28.0,
+      37.0,
+      50.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A07",
+   "segments": [
+    {
+     "segment_id": "A07-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A07-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A07-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A07-s3",
+     "start_index": 23,
+     "end_index": 31,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A07-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      40.0,
+      28.0,
+      42.0
+     ]
+    },
+    {
+     "segment_id": "A07-s3",
+     "start_index": 23,
+     "end_index": 31,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "bounds_m": [
+      46.0,
+      40.0,
+      64.0,
+      42.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A08",
+   "segments": [
+    {
+     "segment_id": "A08-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A08-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A08-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A08-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A08-s4",
+     "start_index": 30,
+     "end_index": 38,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A08-s4",
+     "start_index": 30,
+     "end_index": 38,
+     "cell_indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ],
+     "bounds_m": [
+      45.0,
+      60.0,
+      47.0,
+      78.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A09",
+   "segments": [
+    {
+     "segment_id": "A09-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A09-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A09-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A09-s3",
+     "start_index": 23,
+     "end_index": 28,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A09-s3",
+     "start_index": 23,
+     "end_index": 28,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ],
+     "bounds_m": [
+      46.0,
+      50.0,
+      58.0,
+      52.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A10",
+   "segments": [
+    {
+     "segment_id": "A10-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A10-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A10-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A10-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A10-s4",
+     "start_index": 30,
+     "end_index": 35,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A10-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      55.0,
+      28.0,
+      57.0,
+      46.0
+     ]
+    },
+    {
+     "segment_id": "A10-s4",
+     "start_index": 30,
+     "end_index": 35,
+     "cell_indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ],
+     "bounds_m": [
+      55.0,
+      60.0,
+      57.0,
+      72.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A11",
+   "segments": [
+    {
+     "segment_id": "A11-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A11-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A11-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A11-s3",
+     "start_index": 23,
+     "end_index": 25,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A11-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      28.0,
+      60.0,
+      46.0,
+      62.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A12",
+   "segments": [
+    {
+     "segment_id": "A12-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A12-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A12-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A12-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A12-s4",
+     "start_index": 30,
+     "end_index": 32,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A12-s4",
+     "start_index": 30,
+     "end_index": 32,
+     "cell_indices": [
+      30,
+      31,
+      32
+     ],
+     "bounds_m": [
+      65.0,
+      60.0,
+      67.0,
+      66.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A13",
+   "segments": [
+    {
+     "segment_id": "A13-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A13-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A13-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A13-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A13-s4",
+     "start_index": 30,
+     "end_index": 39,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A13-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      70.0,
+      28.0,
+      72.0
+     ]
+    },
+    {
+     "segment_id": "A13-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "bounds_m": [
+      46.0,
+      70.0,
+      60.0,
+      72.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A14",
+   "segments": [
+    {
+     "segment_id": "A14-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A14-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "low-support"
+    },
+    {
+     "segment_id": "A14-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A14-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A14-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      75.0,
+      28.0,
+      77.0,
+      46.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A15",
+   "segments": [
+    {
+     "segment_id": "A15-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A15-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A15-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A15-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A15-s4",
+     "start_index": 30,
+     "end_index": 36,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A15-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "bounds_m": [
+      46.0,
+      80.0,
+      60.0,
+      82.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A16",
+   "segments": [
+    {
+     "segment_id": "A16-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A16-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A16-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A16-s3",
+     "start_index": 23,
+     "end_index": 26,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A16-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      85.0,
+      16.0,
+      87.0,
+      28.0
+     ]
+    },
+    {
+     "segment_id": "A16-s3",
+     "start_index": 23,
+     "end_index": 26,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26
+     ],
+     "bounds_m": [
+      85.0,
+      46.0,
+      87.0,
+      54.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A17",
+   "segments": [
+    {
+     "segment_id": "A17-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A17-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A17-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A17-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A17-s4",
+     "start_index": 30,
+     "end_index": 33,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A17-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      90.0,
+      28.0,
+      92.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A18",
+   "segments": [
+    {
+     "segment_id": "A18-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A18-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A18-s2",
+     "start_index": 14,
+     "end_index": 23,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A18-s2",
+     "start_index": 14,
+     "end_index": 23,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "bounds_m": [
+      95.0,
+      28.0,
+      97.0,
+      48.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A19",
+   "segments": [
+    {
+     "segment_id": "A19-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A19-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A19-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A19-s3",
+     "start_index": 23,
+     "end_index": 30,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A19-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      100.0,
+      28.0,
+      102.0
+     ]
+    },
+    {
+     "segment_id": "A19-s3",
+     "start_index": 23,
+     "end_index": 30,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ],
+     "bounds_m": [
+      46.0,
+      100.0,
+      62.0,
+      102.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A20",
+   "segments": [
+    {
+     "segment_id": "A20-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A20-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A20-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A20-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A20-s4",
+     "start_index": 30,
+     "end_index": 37,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A20-s4",
+     "start_index": 30,
+     "end_index": 37,
+     "cell_indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ],
+     "bounds_m": [
+      105.0,
+      60.0,
+      107.0,
+      76.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A21",
+   "segments": [
+    {
+     "segment_id": "A21-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A21-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A21-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A21-s3",
+     "start_index": 23,
+     "end_index": 27,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A21-s3",
+     "start_index": 23,
+     "end_index": 27,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27
+     ],
+     "bounds_m": [
+      46.0,
+      110.0,
+      56.0,
+      112.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A22",
+   "segments": [
+    {
+     "segment_id": "A22-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A22-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A22-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A22-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A22-s4",
+     "start_index": 30,
+     "end_index": 34,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A22-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      115.0,
+      28.0,
+      117.0,
+      46.0
+     ]
+    },
+    {
+     "segment_id": "A22-s4",
+     "start_index": 30,
+     "end_index": 34,
+     "cell_indices": [
+      30,
+      31,
+      32,
+      33,
+      34
+     ],
+     "bounds_m": [
+      115.0,
+      60.0,
+      117.0,
+      70.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A23",
+   "segments": [
+    {
+     "segment_id": "A23-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A23-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A23-s2",
+     "start_index": 14,
+     "end_index": 24,
+     "verdict": "return",
+     "kind": "low-support"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A23-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      120.0,
+      28.0,
+      122.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A24",
+   "segments": [
+    {
+     "segment_id": "A24-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A24-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A24-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A24-s3",
+     "start_index": 23,
+     "end_index": 31,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A24-s3",
+     "start_index": 23,
+     "end_index": 31,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "bounds_m": [
+      125.0,
+      46.0,
+      127.0,
+      64.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A25",
+   "segments": [
+    {
+     "segment_id": "A25-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A25-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A25-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A25-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A25-s4",
+     "start_index": 30,
+     "end_index": 38,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A25-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      130.0,
+      28.0,
+      132.0
+     ]
+    },
+    {
+     "segment_id": "A25-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "bounds_m": [
+      46.0,
+      130.0,
+      60.0,
+      132.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A26",
+   "segments": [
+    {
+     "segment_id": "A26-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A26-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A26-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A26-s3",
+     "start_index": 23,
+     "end_index": 28,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A26-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      135.0,
+      28.0,
+      137.0,
+      46.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A27",
+   "segments": [
+    {
+     "segment_id": "A27-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A27-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A27-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A27-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A27-s4",
+     "start_index": 30,
+     "end_index": 35,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A27-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "bounds_m": [
+      46.0,
+      140.0,
+      60.0,
+      142.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A28",
+   "segments": [
+    {
+     "segment_id": "A28-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A28-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A28-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A28-s3",
+     "start_index": 23,
+     "end_index": 25,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A28-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      145.0,
+      16.0,
+      147.0,
+      28.0
+     ]
+    },
+    {
+     "segment_id": "A28-s3",
+     "start_index": 23,
+     "end_index": 25,
+     "cell_indices": [
+      23,
+      24,
+      25
+     ],
+     "bounds_m": [
+      145.0,
+      46.0,
+      147.0,
+      52.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A29",
+   "segments": [
+    {
+     "segment_id": "A29-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A29-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A29-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A29-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A29-s4",
+     "start_index": 30,
+     "end_index": 32,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A29-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      150.0,
+      28.0,
+      152.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A30",
+   "segments": [
+    {
+     "segment_id": "A30-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A30-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A30-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A30-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A30-s4",
+     "start_index": 30,
+     "end_index": 39,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A30-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      155.0,
+      28.0,
+      157.0,
+      46.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A31",
+   "segments": [
+    {
+     "segment_id": "A31-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A31-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A31-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A31-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A31-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      160.0,
+      28.0,
+      162.0
+     ]
+    },
+    {
+     "segment_id": "A31-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "bounds_m": [
+      46.0,
+      160.0,
+      60.0,
+      162.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A32",
+   "segments": [
+    {
+     "segment_id": "A32-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A32-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "low-support"
+    },
+    {
+     "segment_id": "A32-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A32-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A32-s4",
+     "start_index": 30,
+     "end_index": 36,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A32-s4",
+     "start_index": 30,
+     "end_index": 36,
+     "cell_indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ],
+     "bounds_m": [
+      165.0,
+      60.0,
+      167.0,
+      74.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A33",
+   "segments": [
+    {
+     "segment_id": "A33-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A33-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A33-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A33-s3",
+     "start_index": 23,
+     "end_index": 26,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A33-s3",
+     "start_index": 23,
+     "end_index": 26,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26
+     ],
+     "bounds_m": [
+      46.0,
+      170.0,
+      54.0,
+      172.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A34",
+   "segments": [
+    {
+     "segment_id": "A34-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A34-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A34-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A34-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A34-s4",
+     "start_index": 30,
+     "end_index": 33,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A34-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      175.0,
+      28.0,
+      177.0,
+      46.0
+     ]
+    },
+    {
+     "segment_id": "A34-s4",
+     "start_index": 30,
+     "end_index": 33,
+     "cell_indices": [
+      30,
+      31,
+      32,
+      33
+     ],
+     "bounds_m": [
+      175.0,
+      60.0,
+      177.0,
+      68.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A35",
+   "segments": [
+    {
+     "segment_id": "A35-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A35-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A35-s2",
+     "start_index": 14,
+     "end_index": 23,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A35-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      180.0,
+      28.0,
+      182.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A36",
+   "segments": [
+    {
+     "segment_id": "A36-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A36-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A36-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A36-s3",
+     "start_index": 23,
+     "end_index": 30,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A36-s3",
+     "start_index": 23,
+     "end_index": 30,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ],
+     "bounds_m": [
+      185.0,
+      46.0,
+      187.0,
+      62.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A37",
+   "segments": [
+    {
+     "segment_id": "A37-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A37-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A37-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A37-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A37-s4",
+     "start_index": 30,
+     "end_index": 37,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A37-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      190.0,
+      28.0,
+      192.0
+     ]
+    },
+    {
+     "segment_id": "A37-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "bounds_m": [
+      46.0,
+      190.0,
+      60.0,
+      192.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A38",
+   "segments": [
+    {
+     "segment_id": "A38-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A38-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A38-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A38-s3",
+     "start_index": 23,
+     "end_index": 27,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A38-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      195.0,
+      28.0,
+      197.0,
+      46.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A39",
+   "segments": [
+    {
+     "segment_id": "A39-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A39-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A39-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A39-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A39-s4",
+     "start_index": 30,
+     "end_index": 34,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A39-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "bounds_m": [
+      46.0,
+      200.0,
+      60.0,
+      202.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A40",
+   "segments": [
+    {
+     "segment_id": "A40-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A40-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A40-s2",
+     "start_index": 14,
+     "end_index": 24,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A40-s2",
+     "start_index": 14,
+     "end_index": 24,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "bounds_m": [
+      205.0,
+      28.0,
+      207.0,
+      50.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A41",
+   "segments": [
+    {
+     "segment_id": "A41-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A41-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "low-support"
+    },
+    {
+     "segment_id": "A41-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A41-s3",
+     "start_index": 23,
+     "end_index": 31,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A41-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      28.0,
+      210.0,
+      46.0,
+      212.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A42",
+   "segments": [
+    {
+     "segment_id": "A42-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A42-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A42-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A42-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A42-s4",
+     "start_index": 30,
+     "end_index": 38,
+     "verdict": "release",
+     "kind": "evidence"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A42-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "cell_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "bounds_m": [
+      215.0,
+      28.0,
+      217.0,
+      46.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A43",
+   "segments": [
+    {
+     "segment_id": "A43-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A43-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "return",
+     "kind": "missing"
+    },
+    {
+     "segment_id": "A43-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A43-s3",
+     "start_index": 23,
+     "end_index": 28,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A43-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "cell_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "bounds_m": [
+      16.0,
+      220.0,
+      28.0,
+      222.0
+     ]
+    },
+    {
+     "segment_id": "A43-s3",
+     "start_index": 23,
+     "end_index": 28,
+     "cell_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ],
+     "bounds_m": [
+      46.0,
+      220.0,
+      58.0,
+      222.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A44",
+   "segments": [
+    {
+     "segment_id": "A44-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A44-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A44-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A44-s3",
+     "start_index": 23,
+     "end_index": 29,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A44-s4",
+     "start_index": 30,
+     "end_index": 35,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A44-s4",
+     "start_index": 30,
+     "end_index": 35,
+     "cell_indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ],
+     "bounds_m": [
+      225.0,
+      60.0,
+      227.0,
+      72.0
+     ]
+    }
+   ]
+  },
+  {
+   "line_id": "A45",
+   "segments": [
+    {
+     "segment_id": "A45-s0",
+     "start_index": 0,
+     "end_index": 7,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A45-s1",
+     "start_index": 8,
+     "end_index": 13,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A45-s2",
+     "start_index": 14,
+     "end_index": 22,
+     "verdict": "release",
+     "kind": "evidence"
+    },
+    {
+     "segment_id": "A45-s3",
+     "start_index": 23,
+     "end_index": 25,
+     "verdict": "return",
+     "kind": "missing"
+    }
+   ],
+   "missing": [
+    {
+     "segment_id": "A45-s3",
+     "start_index": 23,
+     "end_index": 25,
+     "cell_indices": [
+      23,
+      24,
+      25
+     ],
+     "bounds_m": [
+      46.0,
+      230.0,
+      52.0,
+      232.0
+     ]
+    }
+   ]
+  }
+ ]
+}
