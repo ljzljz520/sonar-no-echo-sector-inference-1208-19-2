@@ -1,0 +1,18 @@
+{
+  "devices": [
+    {
+      "device_id": "SSS-MK2-A",
+      "device_name": "Mk2 side-scan head (new)",
+      "no_echo_value": -10.0,
+      "valid_depth_range_m": [0.0, 60.0],
+      "datum_note": "Depth below local water level. -10.0 is the firmware no-echo sentinel, not a depth."
+    },
+    {
+      "device_id": "SSS-LEGACY-B",
+      "device_name": "Legacy side-scan head (old)",
+      "no_echo_value": -999.0,
+      "valid_depth_range_m": [-12.0, 48.0],
+      "datum_note": "Offset datum: reported depth = true_depth - 10 m, so a real 0 m shoal reading is -10.0. Same number as the Mk2 sentinel, opposite meaning."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+ "per_class": 20,
+ "samples": [
+  {
+   "file": "samples/flat/flat_00.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_01.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_02.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_03.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_04.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_05.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_06.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_07.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_08.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_09.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_10.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_11.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_12.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_13.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_14.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_15.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_16.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_17.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_18.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/flat/flat_19.png",
+   "label": "flat"
+  },
+  {
+   "file": "samples/shoal/shoal_00.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_01.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_02.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_03.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_04.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_05.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_06.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_07.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_08.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_09.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_10.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_11.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_12.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_13.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_14.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_15.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_16.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_17.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_18.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/shoal/shoal_19.png",
+   "label": "shoal"
+  },
+  {
+   "file": "samples/loss/loss_00.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_01.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_02.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_03.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_04.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_05.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_06.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_07.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_08.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_09.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_10.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_11.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_12.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_13.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_14.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_15.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_16.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_17.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_18.png",
+   "label": "loss"
+  },
+  {
+   "file": "samples/loss/loss_19.png",
+   "label": "loss"
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "records": [
+  {
+   "file": "samples/flat/flat_00.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_01.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_02.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_03.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_04.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_05.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_06.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_07.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_08.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_09.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_10.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_11.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_12.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_13.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_14.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_15.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_16.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_17.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_18.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/flat/flat_19.png",
+   "field_class": "flat",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_00.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_01.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_02.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_03.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_04.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 0.9999
+  },
+  {
+   "file": "samples/shoal/shoal_05.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_06.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_07.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_08.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_09.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_10.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_11.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_12.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_13.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_14.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_15.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 0.9999
+  },
+  {
+   "file": "samples/shoal/shoal_16.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_17.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_18.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/shoal/shoal_19.png",
+   "field_class": "shoal",
+   "required_min_confident_patch_fraction": 0.6,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_00.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_01.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_02.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_03.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_04.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_05.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_06.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_07.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_08.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_09.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_10.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_11.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_12.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_13.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_14.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_15.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_16.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_17.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_18.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  },
+  {
+   "file": "samples/loss/loss_19.png",
+   "field_class": "loss",
+   "required_min_confident_patch_fraction": 0.0,
+   "expected_margin": 1.0
+  }
+ ]
+}
